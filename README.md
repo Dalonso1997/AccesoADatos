@@ -13,6 +13,7 @@ Prácticas del módulo **Acceso a Datos** de 2º de DAM (curso 2026/27): persist
 |---|---|
 | [`PracticaVeterinariaSolucion`](PracticaVeterinariaSolucion) | Gestión de una clínica veterinaria sobre MySQL con **JDBC** y patrón **DAO** |
 | [`Hoja05Ciudades`](Hoja05Ciudades) | Lectura de un CSV y serialización de objetos en fichero (`ObjectOutputStream` sin cabecera) |
+| [`TiendaJPA`](TiendaJPA) | Mapeo objeto-relacional con **Hibernate (JPA)**: CRUD, JPQL y relaciones |
 
 ## 🐾 Práctica Veterinaria
 
